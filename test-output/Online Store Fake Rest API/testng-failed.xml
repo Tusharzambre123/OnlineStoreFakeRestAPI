@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite thread-count="2" parallel="tests" name="Failed suite [Online Store Fake Rest API]" guice-stage="DEVELOPMENT">
+  <listeners>
+    <listener class-name="utils.ExtentReporter"/>
+  </listeners>
+  <test thread-count="2" parallel="tests" name="User Test(failed)">
+    <classes>
+      <class name="testcases.UserTests">
+        <methods>
+          <include name="testDeleteNewUser"/>
+          <include name="testGetUsersSortedAscOrder"/>
+          <include name="testUpdateNewUser"/>
+          <include name="testGetAllUsers"/>
+          <include name="testGetUsersWithLimit"/>
+          <include name="testGetUsersSortedDescOrder"/>
+          <include name="testGetUserById"/>
+          <include name="setup"/>
+          <include name="testCreateNewUser"/>
+        </methods>
+      </class> <!-- testcases.UserTests -->
+    </classes>
+  </test> <!-- User Test(failed) -->
+  <test thread-count="2" parallel="tests" name="Product Test(failed)">
+    <classes>
+      <class name="testcases.CartTests">
+        <methods>
+          <include name="testGetCartsSorted"/>
+          <include name="testGetCartsByDateRange"/>
+          <include name="testGetCartsWithLimit"/>
+          <include name="testGetAllCarts"/>
+          <include name="testGetCartById"/>
+          <include name="testGetCartsSortedAsc"/>
+          <include name="testUpdateCart"/>
+          <include name="testGetUserCart"/>
+          <include name="testCreateCart"/>
+          <include name="setup"/>
+          <include name="testDeleteCart"/>
+        </methods>
+      </class> <!-- testcases.CartTests -->
+      <class name="testcases.ProductTests">
+        <methods>
+          <include name="testGetSingleProductById"/>
+          <include name="testGetAllCategoryProducts"/>
+          <include name="testGetSortedProductsAscOrder"/>
+          <include name="testGetSortedProductsDscOrder"/>
+          <include name="testGetProductsByCategory"/>
+          <include name="testCreateNewProduct"/>
+          <include name="testGetLimitedProducts"/>
+          <include name="testUpdateExistingProduct"/>
+          <include name="testDeleteExistingProduct"/>
+          <include name="testGetAllProducts"/>
+          <include name="setup"/>
+        </methods>
+      </class> <!-- testcases.ProductTests -->
+      <class name="testcases.UserTests">
+        <methods>
+          <include name="testDeleteNewUser"/>
+          <include name="testGetUsersSortedAscOrder"/>
+          <include name="testUpdateNewUser"/>
+          <include name="testGetAllUsers"/>
+          <include name="testGetUsersWithLimit"/>
+          <include name="testGetUsersSortedDescOrder"/>
+          <include name="testGetUserById"/>
+          <include name="setup"/>
+          <include name="testCreateNewUser"/>
+        </methods>
+      </class> <!-- testcases.UserTests -->
+    </classes>
+  </test> <!-- Product Test(failed) -->
+</suite> <!-- Failed suite [Online Store Fake Rest API] -->

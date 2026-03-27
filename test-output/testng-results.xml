@@ -1,0 +1,384 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="56" passed="56" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-03-27T12:41:17 IST" name="Online Store Fake Rest API" finished-at="2026-03-27T12:41:44 IST" duration-ms="27234">
+    <groups>
+    </groups>
+    <test started-at="2026-03-27T12:41:17 IST" name="Product Test" finished-at="2026-03-27T12:41:39 IST" duration-ms="22609">
+      <class name="testcases.UserTests">
+        <test-method is-config="true" signature="setup()[pri:0, instance:testcases.UserTests@7098b907]" started-at="2026-03-27T12:41:30 IST" name="setup" finished-at="2026-03-27T12:41:30 IST" duration-ms="6" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testGetAllUsers()[pri:1, instance:testcases.UserTests@7098b907]" started-at="2026-03-27T12:41:30 IST" name="testGetAllUsers" finished-at="2026-03-27T12:41:31 IST" duration-ms="385" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetAllUsers -->
+        <test-method signature="testGetUserById()[pri:2, instance:testcases.UserTests@7098b907]" started-at="2026-03-27T12:41:31 IST" name="testGetUserById" finished-at="2026-03-27T12:41:31 IST" duration-ms="360" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetUserById -->
+        <test-method signature="testGetUsersWithLimit()[pri:3, instance:testcases.UserTests@7098b907]" started-at="2026-03-27T12:41:31 IST" name="testGetUsersWithLimit" finished-at="2026-03-27T12:41:31 IST" duration-ms="317" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetUsersWithLimit -->
+        <test-method signature="testGetUsersSortedDescOrder()[pri:4, instance:testcases.UserTests@7098b907]" started-at="2026-03-27T12:41:31 IST" name="testGetUsersSortedDescOrder" finished-at="2026-03-27T12:41:32 IST" duration-ms="323" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetUsersSortedDescOrder -->
+        <test-method signature="testGetUsersSortedAscOrder()[pri:5, instance:testcases.UserTests@7098b907]" started-at="2026-03-27T12:41:32 IST" name="testGetUsersSortedAscOrder" finished-at="2026-03-27T12:41:32 IST" duration-ms="316" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetUsersSortedAscOrder -->
+        <test-method signature="testCreateNewUser()[pri:6, instance:testcases.UserTests@7098b907]" started-at="2026-03-27T12:41:32 IST" name="testCreateNewUser" finished-at="2026-03-27T12:41:33 IST" duration-ms="724" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCreateNewUser -->
+        <test-method signature="testUpdateNewUser()[pri:7, instance:testcases.UserTests@7098b907]" started-at="2026-03-27T12:41:33 IST" name="testUpdateNewUser" finished-at="2026-03-27T12:41:33 IST" duration-ms="197" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testUpdateNewUser -->
+        <test-method signature="testDeleteNewUser()[pri:8, instance:testcases.UserTests@7098b907]" started-at="2026-03-27T12:41:33 IST" name="testDeleteNewUser" finished-at="2026-03-27T12:41:33 IST" duration-ms="300" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDeleteNewUser -->
+      </class> <!-- testcases.UserTests -->
+      <class name="testcases.ProductDataDrivenTesting">
+        <test-method is-config="true" signature="setup()[pri:0, instance:testcases.ProductDataDrivenTesting@15d49048]" started-at="2026-03-27T12:41:24 IST" name="setup" finished-at="2026-03-27T12:41:24 IST" duration-ms="8" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testAddNewProduct_UsingCSVData(java.util.Map)[pri:0, instance:testcases.ProductDataDrivenTesting@15d49048]" started-at="2026-03-27T12:41:24 IST" name="testAddNewProduct_UsingCSVData" data-provider="csvDataProvider" finished-at="2026-03-27T12:41:24 IST" duration-ms="251" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{image=https://i.pravatar.cc/100, description=Ergonomic wireless mouse with adjustable DPI., title=Wireless Mouse, category=electronic, price=78.04}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAddNewProduct_UsingCSVData -->
+        <test-method signature="testAddNewProduct_UsingCSVData(java.util.Map)[pri:0, instance:testcases.ProductDataDrivenTesting@15d49048]" started-at="2026-03-27T12:41:24 IST" name="testAddNewProduct_UsingCSVData" data-provider="csvDataProvider" finished-at="2026-03-27T12:41:24 IST" duration-ms="282" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{image=https://i.pravatar.cc/101, description=Mechanical gaming keyboard with RGB backlight., title=Gaming Keyboard, category=electronic, price=190}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAddNewProduct_UsingCSVData -->
+        <test-method signature="testAddNewProduct_UsingCSVData(java.util.Map)[pri:0, instance:testcases.ProductDataDrivenTesting@15d49048]" started-at="2026-03-27T12:41:24 IST" name="testAddNewProduct_UsingCSVData" data-provider="csvDataProvider" finished-at="2026-03-27T12:41:24 IST" duration-ms="262" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{image=https://i.pravatar.cc/102, description=Noise-canceling over-ear headphones with deep bass., title=Bluetooth Headphones, category=electronics, price=23.76}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAddNewProduct_UsingCSVData -->
+        <test-method signature="testAddNewProduct_UsingCSVData(java.util.Map)[pri:0, instance:testcases.ProductDataDrivenTesting@15d49048]" started-at="2026-03-27T12:41:24 IST" name="testAddNewProduct_UsingCSVData" data-provider="csvDataProvider" finished-at="2026-03-27T12:41:25 IST" duration-ms="261" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{image=https://i.pravatar.cc/103, description=Fitness smartwatch with heart rate monitor and GPS., title=Smart Watch, category=wearables, price=100.785}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAddNewProduct_UsingCSVData -->
+        <test-method signature="testAddNewProduct_UsingCSVData(java.util.Map)[pri:0, instance:testcases.ProductDataDrivenTesting@15d49048]" started-at="2026-03-27T12:41:25 IST" name="testAddNewProduct_UsingCSVData" data-provider="csvDataProvider" finished-at="2026-03-27T12:41:25 IST" duration-ms="273" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{image=https://i.pravatar.cc/104, description=Waterproof Bluetooth speaker with 12-hour battery life., title=Portable Speaker, category=audio, price=201.78}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAddNewProduct_UsingCSVData -->
+        <test-method signature="testAddNewProduct_UsingExcelData(java.util.Map)[pri:0, instance:testcases.ProductDataDrivenTesting@15d49048]" started-at="2026-03-27T12:41:28 IST" name="testAddNewProduct_UsingExcelData" data-provider="excelDataProvider" finished-at="2026-03-27T12:41:28 IST" duration-ms="250" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{image=https://i.pravatar.cc/100, description=Ergonomic wireless mouse with adjustable DPI., title=Wireless Mouse, category=electronic, price=78.04}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAddNewProduct_UsingExcelData -->
+        <test-method signature="testAddNewProduct_UsingExcelData(java.util.Map)[pri:0, instance:testcases.ProductDataDrivenTesting@15d49048]" started-at="2026-03-27T12:41:28 IST" name="testAddNewProduct_UsingExcelData" data-provider="excelDataProvider" finished-at="2026-03-27T12:41:28 IST" duration-ms="235" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{image=https://i.pravatar.cc/101, description=Mechanical gaming keyboard with RGB backlight., title=Gaming Keyboard, category=electronic, price=190}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAddNewProduct_UsingExcelData -->
+        <test-method signature="testAddNewProduct_UsingExcelData(java.util.Map)[pri:0, instance:testcases.ProductDataDrivenTesting@15d49048]" started-at="2026-03-27T12:41:28 IST" name="testAddNewProduct_UsingExcelData" data-provider="excelDataProvider" finished-at="2026-03-27T12:41:28 IST" duration-ms="229" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{image=https://i.pravatar.cc/102, description=Noise-canceling over-ear headphones with deep bass., title=Bluetooth Headphones, category=electronics, price=23.76}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAddNewProduct_UsingExcelData -->
+        <test-method signature="testAddNewProduct_UsingExcelData(java.util.Map)[pri:0, instance:testcases.ProductDataDrivenTesting@15d49048]" started-at="2026-03-27T12:41:28 IST" name="testAddNewProduct_UsingExcelData" data-provider="excelDataProvider" finished-at="2026-03-27T12:41:29 IST" duration-ms="271" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{image=https://i.pravatar.cc/103, description=Fitness smartwatch with heart rate monitor and GPS., title=Smart Watch, category=wearables, price=100.785}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAddNewProduct_UsingExcelData -->
+        <test-method signature="testAddNewProduct_UsingExcelData(java.util.Map)[pri:0, instance:testcases.ProductDataDrivenTesting@15d49048]" started-at="2026-03-27T12:41:29 IST" name="testAddNewProduct_UsingExcelData" data-provider="excelDataProvider" finished-at="2026-03-27T12:41:29 IST" duration-ms="230" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{image=https://i.pravatar.cc/104, description=Waterproof Bluetooth speaker with 12-hour battery life., title=Portable Speaker, category=audio, price=201.78}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAddNewProduct_UsingExcelData -->
+        <test-method signature="testAddNewProduct_UsingJSONData(java.util.Map)[pri:0, instance:testcases.ProductDataDrivenTesting@15d49048]" started-at="2026-03-27T12:41:29 IST" name="testAddNewProduct_UsingJSONData" data-provider="jsonDataProvider" finished-at="2026-03-27T12:41:29 IST" duration-ms="229" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{title=Wireless Mouse, price=25.99, description=Ergonomic wireless mouse with adjustable DPI., image=https://i.pravatar.cc/100, category=electronic}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAddNewProduct_UsingJSONData -->
+        <test-method signature="testAddNewProduct_UsingJSONData(java.util.Map)[pri:0, instance:testcases.ProductDataDrivenTesting@15d49048]" started-at="2026-03-27T12:41:29 IST" name="testAddNewProduct_UsingJSONData" data-provider="jsonDataProvider" finished-at="2026-03-27T12:41:29 IST" duration-ms="224" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{title=Gaming Keyboard, price=49.99, description=Mechanical gaming keyboard with RGB backlight., image=https://i.pravatar.cc/101, category=electronic}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAddNewProduct_UsingJSONData -->
+        <test-method signature="testAddNewProduct_UsingJSONData(java.util.Map)[pri:0, instance:testcases.ProductDataDrivenTesting@15d49048]" started-at="2026-03-27T12:41:30 IST" name="testAddNewProduct_UsingJSONData" data-provider="jsonDataProvider" finished-at="2026-03-27T12:41:30 IST" duration-ms="266" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{title=Bluetooth Headphones, price=79.99, description=Noise-canceling over-ear headphones with deep bass., image=https://i.pravatar.cc/102, category=electronics}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAddNewProduct_UsingJSONData -->
+        <test-method signature="testAddNewProduct_UsingJSONData(java.util.Map)[pri:0, instance:testcases.ProductDataDrivenTesting@15d49048]" started-at="2026-03-27T12:41:30 IST" name="testAddNewProduct_UsingJSONData" data-provider="jsonDataProvider" finished-at="2026-03-27T12:41:30 IST" duration-ms="229" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{title=Smart Watch, price=129.99, description=Fitness smartwatch with heart rate monitor and GPS., image=https://i.pravatar.cc/103, category=wearables}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAddNewProduct_UsingJSONData -->
+        <test-method signature="testAddNewProduct_UsingJSONData(java.util.Map)[pri:0, instance:testcases.ProductDataDrivenTesting@15d49048]" started-at="2026-03-27T12:41:30 IST" name="testAddNewProduct_UsingJSONData" data-provider="jsonDataProvider" finished-at="2026-03-27T12:41:30 IST" duration-ms="227" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{title=Portable Speaker, price=39.99, description=Waterproof Bluetooth speaker with 12-hour battery life., image=https://i.pravatar.cc/104, category=audio}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAddNewProduct_UsingJSONData -->
+      </class> <!-- testcases.ProductDataDrivenTesting -->
+      <class name="testcases.CartTests">
+        <test-method is-config="true" signature="setup()[pri:0, instance:testcases.CartTests@503f91c3]" started-at="2026-03-27T12:41:33 IST" name="setup" finished-at="2026-03-27T12:41:33 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testGetAllCarts()[pri:1, instance:testcases.CartTests@503f91c3]" started-at="2026-03-27T12:41:33 IST" name="testGetAllCarts" finished-at="2026-03-27T12:41:34 IST" duration-ms="350" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetAllCarts -->
+        <test-method signature="testGetCartById()[pri:2, instance:testcases.CartTests@503f91c3]" started-at="2026-03-27T12:41:34 IST" name="testGetCartById" finished-at="2026-03-27T12:41:34 IST" duration-ms="327" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetCartById -->
+        <test-method signature="testGetCartsByDateRange()[pri:3, instance:testcases.CartTests@503f91c3]" started-at="2026-03-27T12:41:34 IST" name="testGetCartsByDateRange" finished-at="2026-03-27T12:41:34 IST" duration-ms="356" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetCartsByDateRange -->
+        <test-method signature="testGetUserCart()[pri:4, instance:testcases.CartTests@503f91c3]" started-at="2026-03-27T12:41:34 IST" name="testGetUserCart" finished-at="2026-03-27T12:41:35 IST" duration-ms="339" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetUserCart -->
+        <test-method signature="testGetCartsWithLimit()[pri:5, instance:testcases.CartTests@503f91c3]" started-at="2026-03-27T12:41:35 IST" name="testGetCartsWithLimit" finished-at="2026-03-27T12:41:35 IST" duration-ms="311" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetCartsWithLimit -->
+        <test-method signature="testGetCartsSorted()[pri:6, instance:testcases.CartTests@503f91c3]" started-at="2026-03-27T12:41:35 IST" name="testGetCartsSorted" finished-at="2026-03-27T12:41:35 IST" duration-ms="321" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetCartsSorted -->
+        <test-method signature="testGetCartsSortedAsc()[pri:7, instance:testcases.CartTests@503f91c3]" started-at="2026-03-27T12:41:35 IST" name="testGetCartsSortedAsc" finished-at="2026-03-27T12:41:36 IST" duration-ms="384" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetCartsSortedAsc -->
+        <test-method signature="testCreateCart()[pri:8, instance:testcases.CartTests@503f91c3]" started-at="2026-03-27T12:41:36 IST" name="testCreateCart" finished-at="2026-03-27T12:41:36 IST" duration-ms="228" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCreateCart -->
+        <test-method signature="testUpdateCart()[pri:9, instance:testcases.CartTests@503f91c3]" started-at="2026-03-27T12:41:36 IST" name="testUpdateCart" finished-at="2026-03-27T12:41:36 IST" duration-ms="228" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testUpdateCart -->
+        <test-method signature="testDeleteCart()[pri:10, instance:testcases.CartTests@503f91c3]" started-at="2026-03-27T12:41:36 IST" name="testDeleteCart" finished-at="2026-03-27T12:41:37 IST" duration-ms="307" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDeleteCart -->
+      </class> <!-- testcases.CartTests -->
+      <class name="testcases.ProductTests">
+        <test-method is-config="true" signature="setup()[pri:0, instance:testcases.ProductTests@21be3395]" started-at="2026-03-27T12:41:17 IST" name="setup" finished-at="2026-03-27T12:41:17 IST" duration-ms="533" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testGetAllProducts()[pri:1, instance:testcases.ProductTests@21be3395]" started-at="2026-03-27T12:41:17 IST" name="testGetAllProducts" finished-at="2026-03-27T12:41:20 IST" duration-ms="3023" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetAllProducts -->
+        <test-method signature="testGetSingleProductById()[pri:2, instance:testcases.ProductTests@21be3395]" started-at="2026-03-27T12:41:20 IST" name="testGetSingleProductById" finished-at="2026-03-27T12:41:21 IST" duration-ms="245" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetSingleProductById -->
+        <test-method signature="testGetLimitedProducts()[pri:3, instance:testcases.ProductTests@21be3395]" started-at="2026-03-27T12:41:21 IST" name="testGetLimitedProducts" finished-at="2026-03-27T12:41:21 IST" duration-ms="267" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetLimitedProducts -->
+        <test-method signature="testGetSortedProductsDscOrder()[pri:4, instance:testcases.ProductTests@21be3395]" started-at="2026-03-27T12:41:21 IST" name="testGetSortedProductsDscOrder" finished-at="2026-03-27T12:41:21 IST" duration-ms="334" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetSortedProductsDscOrder -->
+        <test-method signature="testGetSortedProductsAscOrder()[pri:5, instance:testcases.ProductTests@21be3395]" started-at="2026-03-27T12:41:21 IST" name="testGetSortedProductsAscOrder" finished-at="2026-03-27T12:41:22 IST" duration-ms="238" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetSortedProductsAscOrder -->
+        <test-method signature="testGetAllCategoryProducts()[pri:6, instance:testcases.ProductTests@21be3395]" started-at="2026-03-27T12:41:22 IST" name="testGetAllCategoryProducts" finished-at="2026-03-27T12:41:22 IST" duration-ms="268" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetAllCategoryProducts -->
+        <test-method signature="testGetProductsByCategory()[pri:7, instance:testcases.ProductTests@21be3395]" started-at="2026-03-27T12:41:22 IST" name="testGetProductsByCategory" finished-at="2026-03-27T12:41:22 IST" duration-ms="235" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetProductsByCategory -->
+        <test-method signature="testCreateNewProduct()[pri:8, instance:testcases.ProductTests@21be3395]" started-at="2026-03-27T12:41:22 IST" name="testCreateNewProduct" finished-at="2026-03-27T12:41:23 IST" duration-ms="796" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCreateNewProduct -->
+        <test-method signature="testUpdateExistingProduct()[pri:9, instance:testcases.ProductTests@21be3395]" started-at="2026-03-27T12:41:23 IST" name="testUpdateExistingProduct" finished-at="2026-03-27T12:41:23 IST" duration-ms="262" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testUpdateExistingProduct -->
+        <test-method signature="testDeleteExistingProduct()[pri:10, instance:testcases.ProductTests@21be3395]" started-at="2026-03-27T12:41:23 IST" name="testDeleteExistingProduct" finished-at="2026-03-27T12:41:24 IST" duration-ms="217" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDeleteExistingProduct -->
+      </class> <!-- testcases.ProductTests -->
+      <class name="testcases.SchemaTests">
+        <test-method is-config="true" signature="setup()[pri:0, instance:testcases.SchemaTests@13526e59]" started-at="2026-03-27T12:41:37 IST" name="setup" finished-at="2026-03-27T12:41:37 IST" duration-ms="6" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testValidateProductSchema()[pri:1, instance:testcases.SchemaTests@13526e59]" started-at="2026-03-27T12:41:37 IST" name="testValidateProductSchema" finished-at="2026-03-27T12:41:37 IST" duration-ms="455" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidateProductSchema -->
+        <test-method signature="testValidateCartSchema()[pri:2, instance:testcases.SchemaTests@13526e59]" started-at="2026-03-27T12:41:37 IST" name="testValidateCartSchema" finished-at="2026-03-27T12:41:37 IST" duration-ms="284" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidateCartSchema -->
+        <test-method signature="testValidateUserSchema()[pri:3, instance:testcases.SchemaTests@13526e59]" started-at="2026-03-27T12:41:37 IST" name="testValidateUserSchema" finished-at="2026-03-27T12:41:38 IST" duration-ms="683" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidateUserSchema -->
+      </class> <!-- testcases.SchemaTests -->
+      <class name="testcases.LoginTests">
+        <test-method is-config="true" signature="setup()[pri:0, instance:testcases.LoginTests@2235eaab]" started-at="2026-03-27T12:41:38 IST" name="setup" finished-at="2026-03-27T12:41:38 IST" duration-ms="5" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testWithInvalidUserLogin()[pri:1, instance:testcases.LoginTests@2235eaab]" started-at="2026-03-27T12:41:38 IST" name="testWithInvalidUserLogin" finished-at="2026-03-27T12:41:39 IST" duration-ms="705" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testWithInvalidUserLogin -->
+        <test-method signature="testWithValidUserLogin()[pri:2, instance:testcases.LoginTests@2235eaab]" started-at="2026-03-27T12:41:39 IST" name="testWithValidUserLogin" finished-at="2026-03-27T12:41:39 IST" duration-ms="377" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testWithValidUserLogin -->
+      </class> <!-- testcases.LoginTests -->
+    </test> <!-- Product Test -->
+    <test started-at="2026-03-27T12:41:40 IST" name="User Test" finished-at="2026-03-27T12:41:44 IST" duration-ms="3965">
+      <class name="testcases.UserTests">
+        <test-method is-config="true" signature="setup()[pri:0, instance:testcases.UserTests@21d03963]" started-at="2026-03-27T12:41:40 IST" name="setup" finished-at="2026-03-27T12:41:40 IST" duration-ms="5" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testGetAllUsers()[pri:1, instance:testcases.UserTests@21d03963]" started-at="2026-03-27T12:41:40 IST" name="testGetAllUsers" finished-at="2026-03-27T12:41:40 IST" duration-ms="313" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetAllUsers -->
+        <test-method signature="testGetUserById()[pri:2, instance:testcases.UserTests@21d03963]" started-at="2026-03-27T12:41:40 IST" name="testGetUserById" finished-at="2026-03-27T12:41:40 IST" duration-ms="330" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetUserById -->
+        <test-method signature="testGetUsersWithLimit()[pri:3, instance:testcases.UserTests@21d03963]" started-at="2026-03-27T12:41:40 IST" name="testGetUsersWithLimit" finished-at="2026-03-27T12:41:41 IST" duration-ms="472" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetUsersWithLimit -->
+        <test-method signature="testGetUsersSortedDescOrder()[pri:4, instance:testcases.UserTests@21d03963]" started-at="2026-03-27T12:41:41 IST" name="testGetUsersSortedDescOrder" finished-at="2026-03-27T12:41:42 IST" duration-ms="892" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetUsersSortedDescOrder -->
+        <test-method signature="testGetUsersSortedAscOrder()[pri:5, instance:testcases.UserTests@21d03963]" started-at="2026-03-27T12:41:42 IST" name="testGetUsersSortedAscOrder" finished-at="2026-03-27T12:41:42 IST" duration-ms="571" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetUsersSortedAscOrder -->
+        <test-method signature="testCreateNewUser()[pri:6, instance:testcases.UserTests@21d03963]" started-at="2026-03-27T12:41:42 IST" name="testCreateNewUser" finished-at="2026-03-27T12:41:43 IST" duration-ms="618" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCreateNewUser -->
+        <test-method signature="testUpdateNewUser()[pri:7, instance:testcases.UserTests@21d03963]" started-at="2026-03-27T12:41:43 IST" name="testUpdateNewUser" finished-at="2026-03-27T12:41:43 IST" duration-ms="335" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testUpdateNewUser -->
+        <test-method signature="testDeleteNewUser()[pri:8, instance:testcases.UserTests@21d03963]" started-at="2026-03-27T12:41:43 IST" name="testDeleteNewUser" finished-at="2026-03-27T12:41:44 IST" duration-ms="336" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDeleteNewUser -->
+      </class> <!-- testcases.UserTests -->
+    </test> <!-- User Test -->
+  </suite> <!-- Online Store Fake Rest API -->
+</testng-results>
